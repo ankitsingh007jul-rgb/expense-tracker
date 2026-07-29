@@ -43,9 +43,34 @@ A responsive web application that helps users manage their income and expenses.
 
 ## Project Structure
 
-Coming Soon...
+```text
+expense-tracker/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── screenshots/
+    ├── home.png
+    ├── transactions.png
+```
 
 ---
+
+## 🚀 Future Improvements
+
+- User Authentication
+- Cloud Database Integration
+- Monthly Expense Reports
+- Charts and Analytics
+- Dark Mode
+- Export Transactions to CSV/PDF
+
+---
+
+- ## 🌐 Live Demo
+
+https://ankitsingh007jul-rgb!.github.io/expense-tracker/
 
 ## Installation
 
