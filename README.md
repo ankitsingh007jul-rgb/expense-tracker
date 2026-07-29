@@ -24,7 +24,13 @@ A responsive web application that helps users manage their income and expenses.
 
 ## Screenshots
 
-Coming Soon...
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+### Transactions
+
+![Transactions](screenshots/transactions.png)
 
 ---
 
