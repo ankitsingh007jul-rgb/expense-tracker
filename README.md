@@ -43,7 +43,7 @@ A responsive web application that helps users manage their income and expenses.
 
 ## Project Structure
 
-```text
+
 expense-tracker/
 │
 ├── index.html
@@ -53,7 +53,7 @@ expense-tracker/
 └── screenshots/
     ├── home.png
     ├── transactions.png
-```
+
 
 ---
 
