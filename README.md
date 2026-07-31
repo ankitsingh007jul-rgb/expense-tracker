@@ -7,7 +7,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
-A responsive web application that helps users manage their income and expenses.
+A responsive web application that helps users manage their income and expenses. 
 
 ---
 
