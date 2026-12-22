@@ -1,8 +1,4 @@
-That matches the two bugs I spotted, plus one **hidden typo in your Live Demo URL** (`ankitsingh007jul-rgb!.github.io` has an exclamation mark `!` right after your username).
 
-Here is the fixed `README.md` ready to copy and paste:
-
-```markdown
 # 💰 Expense Tracker
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
